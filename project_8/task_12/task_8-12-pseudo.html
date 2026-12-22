@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Псевдоклассы</title>
+  <style>
+li:first-child { font-weight: bold; }
+    li:last-child { color: #2e7d32; }
+    li:nth-child(3n) { background: #fff59d; }
+    li:not(:first-child) { border-top: 1px solid #ddd; }
+    table { border-collapse: collapse; }
+    td { border: 1px solid #ccc; padding: 6px 12px; }
+    tr:nth-child(even) { background: #eeeeee; }
+    a { color: #1565c0; }
+    a[href$=".pdf"] { color: red; }
+    a:hover { color: orange; }
+    input:required { border: 2px solid #c62828; }
+    input:focus { outline: 3px solid #64b5f6; }
+  </style>
+</head>
+<body>
+<ol>
+    <li>Пункт 1</li>
+    <li>Пункт 2</li>
+    <li>Пункт 3</li>
+    <li>Пункт 4</li>
+    <li>Пункт 5</li>
+    <li>Пункт 6</li>
+  </ol>
+  <table>
+    <tr><td>Строка 1</td><td>Значение 10</td></tr>
+    <tr><td>Строка 2</td><td>Значение 20</td></tr>
+    <tr><td>Строка 3</td><td>Значение 30</td></tr>
+    <tr><td>Строка 4</td><td>Значение 40</td></tr>
+    <tr><td>Строка 5</td><td>Значение 50</td></tr>
+  </table>
+  <p>
+    <a href="about.html">О нас</a>
+    <a href="https://stepik.org">Stepik</a>
+    <a href="document.pdf">Документ PDF</a>
+  </p>
+  <form>
+    <input type="text" placeholder="Имя">
+    <input type="email" placeholder="Email" required>
+    <button>Отправить</button>
+  </form>
+</body>
+</html>
